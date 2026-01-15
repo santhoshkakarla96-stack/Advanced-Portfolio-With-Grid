@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="My personal portfolio website - Web Developer">
+  <title>Santhosh Kakarla | Web Developer Portfolio</title>
+
+
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header__container">
+      <a href="#" class="header__logo">SK</a>
+
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li><a href="#home" class="header__nav-link">Home</a></li>
+          <li><a href="#about" class="header__nav-link">About</a></li>
+          <li><a href="#projects" class="header__nav-link">Projects</a></li>
+          <li><a href="#skills" class="header__nav-link">Skills</a></li>
+          <li><a href="#contact" class="header__nav-link">Contact</a></li>
+        </ul>
+
+        <button class="header__theme-btn" id="theme-toggle">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container">
+      <h1 class="hero__title">Hi, I'm Santhosh Kakarla</h1>
+      <p class="hero__subtitle">A passionate Web Developer learning modern CSS techniques</p>
+      <div class="hero__buttons">
+        <a href="#projects" class="btn btn--primary">View Projects</a>
+        <a href="#contact" class="btn btn--secondary" style="color: white; border-color: white;">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section__title">About Me</h2>
+
+      <div class="about__content">
+        <img src="images/DSC_0538.JPG" alt="santhosh Kakarla" class="about__image">
+
+        <div class="about__text">
+          <h3>Hello! I'm Santhosh Kakarla</h3>
+          <p>
+            I'm a web development student currently learning advanced CSS techniques
+            like CSS Grid, Flexbox, and CSS animations. This portfolio is part of
+            my learning journey to master modern web development.
+          </p>
+          <p>
+            I enjoy building clean and responsive websites. My goal is to become
+            a skilled frontend developer and create beautiful user experiences.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section section--gray">
+    <div class="container">
+      <h2 class="section__title">My Projects</h2>
+
+      <div class="portfolio-grid">
+
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop"
+            alt="Calculator App" class="project-card__image">
+          <div class="project-card__content">
+            <h3 class="project-card__title">Calculator App</h3>
+            <p class="project-card__description">
+              A simple calculator built with HTML, CSS, and JavaScript.
+            </p>
+            <div class="project-card__tags">
+              <span class="project-card__tag">HTML</span>
+              <span class="project-card__tag">CSS</span>
+              <span class="project-card__tag">JavaScript</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=400&h=250&fit=crop" alt="Weather App"
+            class="project-card__image">
+          <div class="project-card__content">
+            <h3 class="project-card__title">Weather App</h3>
+            <p class="project-card__description">
+              A weather application that shows current weather using an API.
+            </p>
+            <div class="project-card__tags">
+              <span class="project-card__tag">HTML</span>
+              <span class="project-card__tag">CSS</span>
+              <span class="project-card__tag">API</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=250&fit=crop" alt="To-Do List"
+            class="project-card__image">
+          <div class="project-card__content">
+            <h3 class="project-card__title">To-Do List</h3>
+            <p class="project-card__description">
+              A task management app to add, edit, and delete tasks.
+            </p>
+            <div class="project-card__tags">
+              <span class="project-card__tag">HTML</span>
+              <span class="project-card__tag">CSS</span>
+              <span class="project-card__tag">JavaScript</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop"
+            alt="Portfolio Website" class="project-card__image">
+          <div class="project-card__content">
+            <h3 class="project-card__title">Portfolio Website</h3>
+            <p class="project-card__description">
+              This portfolio website built with CSS Grid and Flexbox.
+            </p>
+            <div class="project-card__tags">
+              <span class="project-card__tag">CSS Grid</span>
+              <span class="project-card__tag">Flexbox</span>
+              <span class="project-card__tag">BEM</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section__title">My Skills</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-card__icon">💻</div>
+          <h3 class="skill-card__title">HTML5</h3>
+          <p>Semantic markup</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">🎨</div>
+          <h3 class="skill-card__title">CSS3</h3>
+          <p>Grid, Flexbox, Animations</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">⚡</div>
+          <h3 class="skill-card__title">JavaScript</h3>
+          <p>DOM manipulation</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">📱</div>
+          <h3 class="skill-card__title">Responsive</h3>
+          <p>Mobile-first design</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section section--gray">
+    <div class="container">
+      <h2 class="section__title">Contact Me</h2>
+
+      <div class="contact__container">
+
+        <div class="contact__info">
+          <h3>Get in Touch</h3>
+          <p>Feel free to reach out if you have any questions!</p>
+
+          <div class="contact__item">
+            <span class="contact__icon">📧</span>
+            <span>santhoshkakarla96@gmail.com</span>
+          </div>
+
+          <div class="contact__item">
+            <span class="contact__icon">📍</span>
+            <span>Visakhapatnam,India</span>
+          </div>
+        </div>
+
+        <form class="contact__form">
+          <div class="form__group">
+            <label for="name" class="form__label">Name</label>
+            <input type="text" id="name" class="form__input" placeholder="Your name">
+          </div>
+
+          <div class="form__group">
+            <label for="email" class="form__label">Email</label>
+            <input type="email" id="email" class="form__input" placeholder="Your email">
+          </div>
+
+          <div class="form__group">
+            <label for="message" class="form__label">Message</label>
+            <textarea id="message" class="form__textarea" placeholder="Your message"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary">Send Message</button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__social">
+        <a href="#" class="footer__social-link">GitHub</a>
+        <a href="#" class="footer__social-link">LinkedIn</a>
+        <a href="#" class="footer__social-link">Twitter</a>
+      </div>
+      <p>© 2026 Santhosh Kakarla. Built while learning CSS Grid.</p>
+    </div>
+  </footer>
+
+  <script src="js/theme-switcher.js"></script>
+</body>
+
+</html>

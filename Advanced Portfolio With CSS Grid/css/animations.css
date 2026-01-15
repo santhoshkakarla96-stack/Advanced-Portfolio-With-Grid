@@ -1,0 +1,93 @@
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+
+.animate-fadeIn {
+    animation: fadeIn 0.5s ease-out;
+}
+
+.animate-fadeInUp {
+    animation: fadeInUp 0.5s ease-out;
+}
+
+
+
+.project-card {
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+
+a {
+    transition: color 0.3s ease;
+}
+
+.skill-card {
+    transition: transform 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: scale(1.05);
+}
+
+.project-card__image {
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-card__image {
+    transform: scale(1.1);
+}
+
+.footer__social-link {
+    transition: transform 0.3s ease;
+}
+
+.footer__social-link:hover {
+    transform: scale(1.2);
+}
+
+
+.hero__title {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.hero__subtitle {
+    animation: fadeInUp 0.6s ease-out 0.2s backwards;
+}
+
+.hero__buttons {
+    animation: fadeInUp 0.6s ease-out 0.4s backwards;
+}
